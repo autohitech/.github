@@ -1,0 +1,41 @@
+name: 오류 보고
+description: 지원 중인 프로젝트의 기대 동작과 실제 결과를 알려 주세요.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        고객명, 설비 주소, 계정 정보, 운영 로그나 실제 화면 대신 가상 예시를 사용하세요.
+        [보안 제보](https://github.com/autohitech/.github/blob/main/SECURITY.md)와 [현장 지원 요청](https://github.com/autohitech/.github/blob/main/SUPPORT.md)은 이 양식을 사용하지 않습니다.
+  - type: input
+    id: environment
+    attributes:
+      label: 대상 버전과 시험 환경
+      placeholder: 예) 릴리스 버전 또는 커밋, 운영체제, 시뮬레이터 종류
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 문제를 확인한 순서
+      description: 가상 입력과 수행 단계를 적어 주세요. 재현이 어렵다면 처음 관찰한 조건을 적어 주세요. 실제 설비에서 재현할 필요는 없습니다.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 기대한 동작
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: 실제 결과와 영향
+      description: 원본 로그 대신 오류 증상과 영향을 요약해 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: recovery
+    attributes:
+      label: 이전 버전과의 차이 또는 복구 여부
+      description: 이미 확인한 경우에만 적어 주세요.
