@@ -1,4 +1,9 @@
-# 예시 — 각 현행 repo에 복사해서 실명/GH ID로 교체
-# * @autohitech/scada-active
-# /SCB-* @autohitech/hw-board
-# /SCM-* @autohitech/hw-board
+# 각 프로젝트의 .github/CODEOWNERS에 적용하기 전, 아래 예시 팀 대신
+# 해당 저장소에 쓰기 권한이 있는 실제 공개 팀 또는 GitHub 사용자를 지정하세요.
+# 기본 담당자를 먼저 쓰고, 범위가 좁은 규칙은 뒤에 둡니다.
+*                  @autohitech/maintainers
+/docs/             @autohitech/maintainers @autohitech/documentation
+/.github/          @autohitech/maintainers
+
+# 마지막으로 일치한 규칙이 적용됩니다. 담당자 지정은 읽기 권한을 격리하지 않습니다.
+# 승인 강제는 별도의 브랜치 규칙에서 설정합니다.
